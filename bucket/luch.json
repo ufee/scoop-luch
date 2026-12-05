@@ -1,0 +1,37 @@
+{
+    "version": "26.12.1",
+    "description": "Tiny screenshot tool that lights up your selection with a beam. PrtScn, select, Enter.",
+    "homepage": "https://github.com/ufee/luch-shot",
+    "license": "MIT",
+    "notes": "Luch starts with Windows after its first run; turn it off in the tray menu.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ufee/luch-shot/releases/download/v26.12.1/Luch-v26.12.1-x64.zip",
+            "hash": "9813939ba933509d49125f005111964946b47f2875d0881d1da392de3a1fd189"
+        }
+    },
+    "extract_dir": "Luch",
+    "bin": "luch.exe",
+    "shortcuts": [
+        [
+            "luch.exe",
+            "Luch"
+        ]
+    ],
+    "uninstaller": {
+        "script": "if ($cmd -eq 'uninstall') { Remove-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name 'Luch' -ErrorAction SilentlyContinue }"
+    },
+    "checkver": {
+        "github": "https://github.com/ufee/luch-shot"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ufee/luch-shot/releases/download/v$version/Luch-v$version-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
