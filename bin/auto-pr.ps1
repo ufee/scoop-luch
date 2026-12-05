@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "ufee/scoop-luch:main"
+    [String]$upstream = "ufee/scoop-luch:master"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
