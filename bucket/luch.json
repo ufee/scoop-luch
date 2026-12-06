@@ -1,13 +1,13 @@
 {
-    "version": "26.12.2",
+    "version": "26.12.3",
     "description": "Tiny screenshot tool that lights up your selection with a beam. PrtScn, select, Enter.",
     "homepage": "https://github.com/ufee/luch-shot",
     "license": "MIT",
     "notes": "Luch starts with Windows after its first run; turn it off in the tray menu.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ufee/luch-shot/releases/download/v26.12.2/Luch-v26.12.2-x64.zip",
-            "hash": "9b5a20ae46ed018b9a6ab4ae40d6a67bb8d03add357f3732653c9aedbf01a359"
+            "url": "https://github.com/ufee/luch-shot/releases/download/v26.12.3/Luch-v26.12.3-x64.zip",
+            "hash": "edd3aa1a72bce2fac2c3dd689585c363b885fe17102dd98f1d092dccf373a2a9"
         }
     },
     "extract_dir": "Luch",
